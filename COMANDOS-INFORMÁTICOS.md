@@ -1,6 +1,14 @@
 #Ctrl + MAY + d   
 
-Usado en Sublime text nos duplica la linea anterior.
+Usado en Sublime text nos duplica la linea anterior.  
+
+#Ctrl + Z  
+
+Deshacer  
+
+#Ctrl A  
+Selecciona todo.
+
 
 #Copiar una carpeta de BOOTSTRAP  
 
