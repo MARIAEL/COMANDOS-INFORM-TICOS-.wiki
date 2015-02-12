@@ -6,9 +6,13 @@ Usado en Sublime text nos duplica la linea anterior.
 
 Deshacer  
 
-#Ctrl A  
+#Ctrl A 
+ 
 Selecciona todo.
 
+#Para seleccionar todos los archivos de una lista  
+
+Seleccionar el primero pulsar MAY ir al último y seleccionar (después copiar en el lugar de destino)  
 
 #Copiar una carpeta de BOOTSTRAP  
 
